@@ -35,6 +35,7 @@
 #ifndef ANDROID_HARDWARE_AHAL_ASTREAM_H_
 #define ANDROID_HARDWARE_AHAL_ASTREAM_H_
 
+#include <memory>
 #include <stdlib.h>
 #include <unistd.h>
 
